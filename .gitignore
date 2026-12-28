@@ -1,0 +1,8 @@
+# Build outputs
+/dist/
+/android/build/
+
+# Local configuration and signing keys
+local.properties
+*.jks
+*.keystore
